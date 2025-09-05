@@ -1,0 +1,1 @@
+External hardware/components that allow a computer to expand its capabilities/uses however not necessary for core functions. Ex: Mouse, keyboard, printer
